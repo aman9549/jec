@@ -1,0 +1,70 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  /* justify-content: center; */
+  align-items: center;
+}
+
+.container {
+  height: 400px;
+  width: 400px;
+  background: gray;
+  position: relative;
+}
+
+.box {
+  height: 100px;
+  width: 100px;
+}
+
+
+/* 
+types of positions
+
+1.) relative ✅
+2.) absolute ✅
+3.) sticky ✅
+4.) fixed
+5.) static
+
+*/
+
+.box:nth-child(1) {
+  background: red;
+  /* position: relative;
+  left: 300px;
+  top: 300px; */
+}
+.box:nth-child(2) {
+  background: green;
+  position: absolute;
+  /* left: 100px;  */
+right: 0;
+bottom: 0;
+}
+.box:nth-child(3) {
+  background: blue;
+  position: sticky;
+  top: 20px;
+
+}
+.box:nth-child(4) {
+  background: #25d366;
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  font-size: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  height: 80px;
+  width: 80px;
+  color: white;
+}

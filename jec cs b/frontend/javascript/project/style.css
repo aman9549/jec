@@ -1,0 +1,144 @@
+* {
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+  box-sizing: border-box;
+  list-style: none;
+  font-family: sans-serif;
+}
+
+:root {
+  --theme-main: #5356ff;
+  --theme-secondary: #378ce7;
+  --theme-light: #67c6e3;
+  --theme-light-white: #dff5ff;
+}
+
+section {
+  padding: 0 150px;
+}
+
+.header {
+  /* background: var(--theme-light-white); */
+}
+
+.header .navbar {
+  color: var(--theme-light-white);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 0;
+}
+
+.header .navbar .nav-links ul {
+  display: flex;
+  gap: 50px;
+}
+
+.header .navbar .nav-links ul li a {
+  color: #1a1918;
+  font-size: 20px;
+  font-weight: 500;
+}
+.header .navbar .nav-links ul li:nth-child(1) a {
+  color: var(--theme-main);
+}
+
+.navbar img {
+  width: 100px;
+}
+
+.hero-section {
+  background: url(images/bg-4.jpg);
+  min-height: 89.5vh;
+  background-position: center;
+  background-size: cover;
+}
+
+.product-section {
+  padding: 50px 0;
+}
+
+.heading {
+  margin: 60px 0;
+  display: flex;
+  justify-content: center;
+}
+
+.heading h1 {
+  color: #5356ff;
+  font-size: 40px;
+  text-align: center;
+  position: relative;
+  width: fit-content;
+  font-style: italic;
+}
+
+.heading h1::after {
+  content: "";
+  height: 5px;
+  background: linear-gradient(
+    90deg,
+    rgba(83, 86, 255, 1) 21%,
+    rgba(0, 255, 192, 1) 76%
+  );
+  width: 60%;
+  position: absolute;
+  right: -40px;
+  bottom: 0;
+  border-radius: 60px;
+}
+
+.product-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  justify-content: center;
+  column-gap: 100px;
+  row-gap: 100px;
+}
+
+.card {
+  width: 250px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.card h2 {
+  font-size: 15px;
+  font-weight: 400;
+}
+
+.pro-desc {
+  color: gray;
+  font-weight: normal;
+}
+
+.card img {
+  width: 250px;
+  height: 300px;
+}
+
+.pro-price {
+  display: flex;
+  gap: 10px;
+}
+
+.card .pro-price p:nth-child(1) {
+  color: var(--theme-main);
+  font-weight: 600;
+}
+.card .pro-price p:nth-child(2) {
+  text-decoration: line-through;
+}
+
+.price-sec {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card .price-sec i {
+  color: gold;
+  filter: drop-shadow(2px 2px rgb(0, 0, 0));
+}
